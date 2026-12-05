@@ -1,0 +1,8 @@
+node_modules/
+.env
+.keys/
+.cache/
+data/markets.json
+data/vaults.json
+data/resolutions/
+dist/

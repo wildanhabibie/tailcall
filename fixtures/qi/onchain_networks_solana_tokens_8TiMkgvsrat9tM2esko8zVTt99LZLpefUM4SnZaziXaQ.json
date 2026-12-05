@@ -1,0 +1,47 @@
+{
+  "data": {
+    "id": "solana_8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+    "type": "token",
+    "attributes": {
+      "address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "name": "Quantum Inu",
+      "symbol": "QI",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/102179372/large/04a7hhafp6m3mhze5s59jiq5w9i2.?1791614028",
+      "coingecko_coin_id": "quantum-inu-2",
+      "total_supply": "952610368787841.0",
+      "normalized_total_supply": "952610368.787841",
+      "price_usd": "0.0008991887098",
+      "fdv_usd": "856576.488461681",
+      "total_reserve_in_usd": "66483.448212349810738347888233",
+      "volume_usd": {
+        "h24": "1849819.75608333"
+      },
+      "market_cap_usd": "856579.347890443",
+      "launchpad_details": {
+        "graduation_percentage": 100,
+        "completed": true,
+        "completed_at": "2026-10-09T04:48:08.000Z",
+        "migrated_destination_pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn"
+      }
+    },
+    "relationships": {
+      "top_pools": {
+        "data": [
+          {
+            "id": "solana_cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+            "type": "pool"
+          },
+          {
+            "id": "solana_57JmG2uos4wGFtBuerGS2azHEPBBnp8FJRgeLmnx8uXV",
+            "type": "pool"
+          },
+          {
+            "id": "solana_F6HVCtf8UnBiCz7nKMTGTHrDNYTmS7sbw4CgoMSN9Dr5",
+            "type": "pool"
+          }
+        ]
+      }
+    }
+  }
+}
